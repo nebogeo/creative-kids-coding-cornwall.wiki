@@ -15,6 +15,7 @@ Demonstration, code-along:
 3. Try the same with lava inside (much like a planet) - spills everywhere.
 4. Clean up with water...
 5. Go through the remaining primitive shapes (cylinder, cone, toblerone)
+6. Freestyle building time.
 
 Maybe lunchtime???
 
