@@ -9,8 +9,9 @@ Possibilies to explore:
 
  * Scratch on the Raspberry Pi
  * Minecraft/Python
- * Scratch for controlling robots
- * Sensing with the Raspberry Pi
+ * Scratch for controlling simple robots
+ * Sensing (light, magnets, 
  * Using the Raspberry Pi as a web server
+ * Tangible programming with ![flotsam](http://fo.am/flotsam)
 
 
