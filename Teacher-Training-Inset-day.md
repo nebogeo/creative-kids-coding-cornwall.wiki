@@ -33,7 +33,7 @@ The following are further topics which could be explored, either as part of game
 
 ### Music
 
-Music is a [http://www.raspberrypi.org/learning/sonic-pi-lessons/](great way to experience the nature of algorithms directly) as you can hear what's going on, and the notes can represent the way the program is running - bugs can be picked up by your ears. This has also been found to work well in classroom teaching situations, as students can hear each other's work - they are less isolated than working with screen-based projects.
+Music is a [great way to experience the nature of algorithms directly](http://www.raspberrypi.org/learning/sonic-pi-lessons/) as you can hear what's going on, and the notes can represent the way the program is running - bugs can be picked up by your ears. This has also been found to work well in classroom teaching situations, as students can hear each other's work - they are less isolated than working with screen-based projects.
 
 ### Robotics
 
