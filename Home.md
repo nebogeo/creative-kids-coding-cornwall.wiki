@@ -1,3 +1,5 @@
+[[Minecraft Python Workshop]]
+
 # Rough workshop outline/plan
 
 Intro and getting things running:
