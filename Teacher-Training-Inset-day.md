@@ -12,6 +12,11 @@ Possibilies to explore:
  * Scratch for controlling simple robots
  * Sensing (light, magnets, 
  * Using the Raspberry Pi as a web server
- * Tangible programming with ![flotsam](http://fo.am/flotsam)
+ * Tangible programming with [flotsam](http://fo.am/flotsam)
+
+Themes to discuss:
+
+ * Textiles
+ * Robotics
 
 
