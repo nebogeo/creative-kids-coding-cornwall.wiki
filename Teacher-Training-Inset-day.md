@@ -27,7 +27,7 @@ Given the age group and limited time, this could take the form of using an exist
 
 ![](https://github.com/nebogeo/creative-kids-coding-cornwall/raw/master/minecraft/doc/images/title.png)
 
-Minecraft has already been [successful for use with teenagers in Cornwall](http://www.pawfal.org/dave/blog/2014/04/thoughts-on-teaching-programming-with-minecraft-and-python/), teaching them python programming - the advantages are starting with a well known game and modifying it. Also the use of networking to join students together (allowing them to work together and interfere with each other) tends to work well after a bit of chaos.
+Minecraft has already been [successful for use with teenagers in Cornwall](http://www.pawfal.org/dave/blog/2014/04/thoughts-on-teaching-programming-with-minecraft-and-python/), teaching them python programming - the advantages are starting with a well known game and modifying it. Also the use of networking to join students together (allowing them to work together and interfere with each other's worlds) tends to work well after a bit of chaos.
 
 The following are further topics which could be explored, either as part of games or beyond.
 
@@ -37,7 +37,7 @@ Music is a [great way to experience the nature of algorithms directly](http://ww
 
 ### Robotics
 
-One big advantage of the Raspberry Pi is that it [can be used to control Lego mindstorms](http://www.pawfal.org/dave/blog/2014/03/scratch-lego-mindstorms/) or other hardware quite simply/cheaply. This is the best way I've found so far of encouraging primary age children to work together, as one can be programming while another is build and usually someone else takes on the role of communicating between them. These roles seem to emerge by themselves.
+One big advantage of the Raspberry Pi is that it [can be used to control Lego mindstorms](http://www.pawfal.org/dave/blog/2014/03/scratch-lego-mindstorms/) or other hardware quite simply/cheaply. This is the best way I've found so far of encouraging primary age children to work together, as one can be programming while another is building, and usually someone else takes on the role of communicating between them. These roles seem to emerge by themselves.
 
 ![](http://www.pawfal.org/dave/blog/wp-content/uploads/2014/03/blink11.gif)
 
@@ -45,11 +45,11 @@ One big advantage of the Raspberry Pi is that it [can be used to control Lego mi
 
 ### Textiles
 
-Dave/Foam Kernow is currently exploring textiles as a way to teach programming via an [AHRC funded research project with Leeds University](http://www.kairotic.org). One of the outcomes of this project will be classroom teaching materials, so could work well with this project.
+Dave/[Foam Kernow](http://fo.am/kernow) is currently exploring textiles as a way to teach programming via an [AHRC funded research project with Leeds University](http://www.kairotic.org). One of the outcomes of this project will be classroom teaching materials, so could work well with this project.
 
 ![](http://www.pawfal.org/dave/blog/wp-content/uploads/2014/12/comp.jpg)
 
-Part of the research involves exploring physical interfaces for learning programming with: 
+Part of the research involves exploring physical interfaces for learning programming with, these would be available for use if required: 
 
 ![](http://www.pawfal.org/dave/blog/wp-content/uploads/2014/11/makernow.jpg)
 
