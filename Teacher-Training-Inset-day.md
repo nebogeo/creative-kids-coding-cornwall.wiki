@@ -3,8 +3,8 @@
 Aims
  * Introduction and discussion: Teaching coding and algorithmic literacy.
  * An introduction to the Raspberry Pi.
- * Hands-on 'coding lab': playing with some software and hardware being used for teaching coding. 
- * Evaluate suitable approaches for the summer/autumn term primary workshops.
+ * Hands-on 'coding lab': playing with some software and hardware being used for teaching coding in primary schools. 
+ * Evaluate suitable approaches for the summer/autumn year 5 workshops.
 
 Coding lab possibilities we can explore (expanded on below):
 
