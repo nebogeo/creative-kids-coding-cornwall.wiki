@@ -4,5 +4,5 @@ A set of teaching materials and open source technologies used for a variety of p
 
 [[ISSP Truro]]
 
-[[Minecraft Python Workshop (dBsCode)]]
+[[Minecraft Python Workshop]] (dBsCode easter taster 2014/2015)
 
