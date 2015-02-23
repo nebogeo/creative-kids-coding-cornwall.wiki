@@ -1,22 +1,53 @@
 # ISSP Truro Teacher training workshop
 
 Aims
- * An overview and hands-on experience of software and hardware being used for coding teaching.
- * Evaluate suitible approaches for the summer/autumn term primary workshops.
+ * Introduction and discussion: Teaching coding and algorithmic literacy.
  * An introduction to the Raspberry Pi.
+ * Hands-on 'coding lab': playing with some software and hardware being used for teaching coding. 
+ * Evaluate suitable approaches for the summer/autumn term primary workshops.
 
-Possibilies to explore:
+Coding lab possibilities we can explore:
 
- * Scratch on the Raspberry Pi
- * Minecraft/Python
- * Scratch for controlling simple robots
- * Sensing (light, magnets, 
- * Using the Raspberry Pi as a web server
- * Tangible programming with [flotsam](http://fo.am/flotsam)
+ * Scratch on the Raspberry Pi.
+ * Minecraft/Python.
+ * Scratch for programming simple robots.
+ * Environmental Sensing (light, magnets, GPS, accelerometers).
+ * Using the Raspberry Pi as a web server (for mobile projects).
+ * Tangible programming with [Flotsam](http://fo.am/flotsam)
+ * [Sonic Pi](http://www.sonic-pi.net)
+ * 3D graphics on the Raspberry Pi: [example project](https://www.youtube.com/watch?v=HuOsfI9P0OE)
 
-Themes to discuss:
+## Themes to discuss:
 
- * Textiles
- * Robotics
+### Games
 
+Games development is a good theme for children of this age, and fits well with the involvement of Falmouth University. Gamejams and events like [Ludamdare](http://ludumdare.com/compo/) give us some structure to work from, where groups come together to work on games in a limited time in a party-like atmosphere.
+
+Given the age group and limited time, this could take the form of using an existing game to work with rather than starting from nothing. This has the advantage of being more realistic and more fun, but comes at the expense of starting with complexity.
+
+!()[https://github.com/nebogeo/creative-kids-coding-cornwall/raw/master/minecraft/doc/images/title.png]
+
+Minecraft has already been [successful for use with teenagers in Cornwall](http://www.pawfal.org/dave/blog/2014/04/thoughts-on-teaching-programming-with-minecraft-and-python/), teaching them python programming - the advantages are starting with a well known game and modifying it. Also the use of networking to join students together (allowing them to work together and interfere with each other) tends to work well after a bit of chaos.
+
+The following are further topics which could be explored, either as part of games or beyond.
+
+### Music
+
+Music is a [http://www.raspberrypi.org/learning/sonic-pi-lessons/](great way to experience the nature of algorithms directly) as you can hear what's going on, and the notes can represent the way the program is running - bugs can be picked up by your ears. This has also been found to work well in classroom teaching situations, as students can hear each other's work - they are less isolated than working with screen-based projects.
+
+### Robotics
+
+One big advantage of the Raspberry Pi is that it [can be used to control Lego mindstorms](http://www.pawfal.org/dave/blog/2014/03/scratch-lego-mindstorms/) or other hardware quite simply/cheaply. This is the best way I've found so far of encouraging primary age children to work together, as one can be programming while another is build and usually someone else takes on the role of communicating between them. These roles seem to emerge by themselves.
+
+![](http://www.pawfal.org/dave/blog/wp-content/uploads/2014/03/blink11.gif)
+
+![](http://www.pawfal.org/dave/blog/wp-content/uploads/2014/03/IMG_20140317_111808.jpg)
+
+### Textiles
+
+Dave/Foam Kernow is currently exploring textiles as a way to teach programming via an [AHRC funded research project with Leeds University](http://www.kairotic.org). This could provide an interesting focus, we will be working on classroom teaching materials in the summer, so the timing works out.
+
+![](http://www.pawfal.org/dave/blog/wp-content/uploads/2014/12/comp.jpg)
+
+### Drones (kites workshop)
 
