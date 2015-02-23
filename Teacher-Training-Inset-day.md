@@ -6,7 +6,7 @@ Aims
  * Hands-on 'coding lab': playing with some software and hardware being used for teaching coding. 
  * Evaluate suitable approaches for the summer/autumn term primary workshops.
 
-Coding lab possibilities we can explore:
+Coding lab possibilities we can explore (expanded on below):
 
  * Scratch on the Raspberry Pi.
  * Minecraft/Python.
@@ -45,9 +45,17 @@ One big advantage of the Raspberry Pi is that it [can be used to control Lego mi
 
 ### Textiles
 
-Dave/Foam Kernow is currently exploring textiles as a way to teach programming via an [AHRC funded research project with Leeds University](http://www.kairotic.org). This could provide an interesting focus, we will be working on classroom teaching materials in the summer, so the timing works out.
+Dave/Foam Kernow is currently exploring textiles as a way to teach programming via an [AHRC funded research project with Leeds University](http://www.kairotic.org). One of the outcomes of this project will be classroom teaching materials, so could work well with this project.
 
 ![](http://www.pawfal.org/dave/blog/wp-content/uploads/2014/12/comp.jpg)
 
-### Drones (kites workshop)
+Part of the research involves exploring physical interfaces for learning programming with: 
+
+![](http://www.pawfal.org/dave/blog/wp-content/uploads/2014/11/makernow.jpg)
+
+### Drones (kites workshop) with Exeter University
+
+Another project worth mentioning is a collaboration with Exeter University working on drones for environmental research. The focus of this project is a touch screen based programming language in a smartphone app that means we can attach phones to drones to automatically collect environmental data. As part of this we are planning a workshop for children where we use kites in a digital map-making experiment.
+
+
 
