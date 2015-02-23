@@ -25,7 +25,7 @@ Games development is a good theme for children of this age, and fits well with t
 
 Given the age group and limited time, this could take the form of using an existing game to work with rather than starting from nothing. This has the advantage of being more realistic and more fun, but comes at the expense of starting with complexity.
 
-!()[https://github.com/nebogeo/creative-kids-coding-cornwall/raw/master/minecraft/doc/images/title.png]
+![](https://github.com/nebogeo/creative-kids-coding-cornwall/raw/master/minecraft/doc/images/title.png)
 
 Minecraft has already been [successful for use with teenagers in Cornwall](http://www.pawfal.org/dave/blog/2014/04/thoughts-on-teaching-programming-with-minecraft-and-python/), teaching them python programming - the advantages are starting with a well known game and modifying it. Also the use of networking to join students together (allowing them to work together and interfere with each other) tends to work well after a bit of chaos.
 
