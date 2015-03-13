@@ -1,6 +1,6 @@
 # ISSP Truro Teacher training workshop
 
-An introduction to coding, Raspberry Pi and ideas for primary schools by [Dave Griffiths](http://www.pawfal.org/dave/blog/about/) from [Foam Kernow](http://fo.am/kernow). You will be invited to join us for a hands on 'coding lab', playing with a wide variety of open source technologies centred around the Raspberry Pi computer. One of the aims of the workshop will be for us to collect feedback and evaluate ideas for the summer/autumn ISSP teaching project.
+An introduction to coding and the Raspberry Pi by [Dave Griffiths](http://www.pawfal.org/dave/blog/about/) from [Foam Kernow](http://fo.am/kernow). You are invited to join us for a hands on 'coding lab', playing with a wide variety of open source technologies centred around the Raspberry Pi computer used for teaching in primary schools. One of the aims of the workshop will be for us to collect feedback and evaluate ideas for the summer/autumn ISSP teaching project.
 
 Aims
  * Introduction and discussion: Teaching coding and algorithmic literacy.
