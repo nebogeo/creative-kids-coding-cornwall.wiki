@@ -1,21 +1,20 @@
 # ISSP Truro Teacher training workshop
 
+An introduction to coding in primary schools by Dave Griffiths from [Foam Kernow](http://fo.am/kernow), followed by a hands on 'coding lab' playing with a wide variety of technologies centred on the Raspberry Pi. One of the aims of the workshop will be collecting feedback and evaluate different ideas for the summer/autumn ISSP teaching project.
+
 Aims
  * Introduction and discussion: Teaching coding and algorithmic literacy.
  * An introduction to the Raspberry Pi.
  * Hands-on 'coding lab': playing with some software and hardware being used for teaching coding in primary schools. 
  * Evaluate suitable approaches for the summer/autumn year 5 workshops.
 
-Coding lab possibilities we can explore (expanded on below):
+Coding lab possibilities we will explore (expanded on below):
 
  * Scratch on the Raspberry Pi.
- * Minecraft/Python.
+ * [Sonic Pi](http://www.sonic-pi.net) - making music with code 
+ * Python programming with Minecraft.
  * Scratch for programming simple robots.
- * Environmental Sensing (light, magnets, GPS, accelerometers).
- * Using the Raspberry Pi as a web server (for mobile projects).
- * Tangible programming with [Flotsam](http://fo.am/flotsam)
- * [Sonic Pi](http://www.sonic-pi.net)
- * 3D graphics on the Raspberry Pi: [example project](https://www.youtube.com/watch?v=HuOsfI9P0OE)
+ * Physical programming languages with Raspberry Pi hardware - [Flotsam](http://fo.am/flotsam)
 
 ## Themes to discuss:
 
